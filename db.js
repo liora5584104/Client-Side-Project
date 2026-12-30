@@ -5,7 +5,7 @@
     USD: 1,
     GBP: 0.6,
     EURO: 0.7,
-    ILS: 1
+    ILS: 3.4
   };
   const RATES_STORAGE_KEY = "cost_manager_rates_v1";
 
